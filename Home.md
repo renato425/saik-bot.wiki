@@ -6,5 +6,6 @@ Aqui você vai encontrar informações sobre
 * Sistemas e configurações de registro da Kelly
 * Sorteios na Kelly
 * Economia da Kelly
+* Prefixo customizável
 
 Leia essa Wiki para saber como configurar o bot para seu servidor!
